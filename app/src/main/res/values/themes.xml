@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+        <!-- Customize your theme here -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+    </style>
+
+    <!-- Button style that uses the theme colors -->
+    <style name="ThemeButton">
+        <item name="android:backgroundTint">@color/colorPrimary</item> <!-- Use primary color for background -->
+        <item name="android:textColor">@android:color/white</item> <!-- Set text color to white -->
+    </style>
+
+</resources>

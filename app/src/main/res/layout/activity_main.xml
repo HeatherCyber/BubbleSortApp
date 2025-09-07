@@ -1,0 +1,70 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- ScrollView to enable scrolling of sorting content -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Existing layout elements inside the ScrollView -->
+            <TextView
+                android:id="@+id/inputArrayView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Input Array:"
+                android:textSize="18sp"
+                android:paddingBottom="8dp"/>
+
+            <EditText
+                android:id="@+id/inputField"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:hint="Enter numbers (e.g. 9 8 3)"
+                android:inputType="text"
+                android:layout_marginBottom="16dp"/>
+
+            <Button
+                android:id="@+id/sortButton"
+                style="@style/ThemeButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:minWidth="48dp"
+                android:text="SORT"
+                android:layout_marginBottom="16dp"/>
+
+            <TextView
+                android:id="@+id/sortStepsView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="BubbleSort (Intermediate Steps):"
+                android:textSize="16sp"
+                android:paddingTop="16dp"
+                android:autoLink="web"/>
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Quit Button remains at the bottom outside the ScrollView -->
+    <Button
+        android:id="@+id/quitButton"
+        style="@style/ThemeButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp"
+        android:minWidth="48dp"
+        android:text="QUIT"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="16dp"/>
+
+</LinearLayout>

@@ -1,0 +1,35 @@
+# Java / Android Studio
+*.iml
+.gradle/
+local.properties
+
+# IntelliJ / Android Studio project files
+.idea/
+.idea/caches
+.idea/libraries
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+
+# Build outputs
+/build/
+.cxx/
+.externalNativeBuild/
+
+# Captures
+/captures/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Generated APKs
+*.apk
+*.ap_
+
+# NDK / CMake intermediate
+obj/
